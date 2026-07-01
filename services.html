@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | LeGrand Beauty Hub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-tag">LeGrand</span>
+        <h1>Beauty Hub</h1>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section-intro">
+      <div class="container">
+        <h2>Our Services</h2>
+        <p>Choose the salon care you need. Each service is designed for comfort, quality, and a beautiful finish.</p>
+        <div class="deposit-summary">
+          <h3>Deposit policy</h3>
+          <ul>
+            <li>Sisterlocks installation: <strong>Ksh 5,000</strong></li>
+            <li>Sisterlocks retouch: <strong>Ksh 1,000</strong></li>
+            <li>Nails: <strong>Ksh 300</strong></li>
+            <li>Other services: <strong>Ksh 300</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section service-detail-grid">
+      <div class="container">
+        <article class="service-detail">
+          <h3>Nails</h3>
+          <p>Manicures, pedicures, gel polish, acrylic sets, nail art, and nourishing care.</p>
+        </article>
+        <article class="service-detail">
+          <h3>Sisterlocks Installation</h3>
+          <p>Expert braiding, protective styles, and extension installation tailored to your look.</p>
+        </article>
+        <article class="service-detail">
+          <h3>Sisterlocks Retouch</h3>
+          <p>Refreshes, maintenance, and styling support to keep your look neat and healthy.</p>
+        </article>
+        <article class="service-detail">
+          <h3>All Beauty Services</h3>
+          <p>Facials, brows, makeup, and salon grooming for a polished feel.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-booking" id="booking">
+      <div class="container">
+        <div class="section-header">
+          <h2>Book Your Appointment</h2>
+          <p>Reserve your slot with us and pay the required deposit to secure your booking.</p>
+        </div>
+        <form class="form-card" id="bookingForm">
+          <label for="service">Service</label>
+          <select id="service" name="service" required>
+            <option value="">Select a service</option>
+            <option value="sisterlocks-installation">Sisterlocks Installation</option>
+            <option value="sisterlocks-retouch">Sisterlocks Retouch</option>
+            <option value="nails">Nails</option>
+            <option value="other">Other services</option>
+          </select>
+
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="2547XXXXXXXX" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com">
+
+          <label for="contactMethod">Preferred Contact Method</label>
+          <select id="contactMethod" name="contactMethod" required>
+            <option value="whatsapp">WhatsApp</option>
+            <option value="email">Email</option>
+          </select>
+
+          <label for="date">Preferred Date</label>
+          <input type="date" id="date" name="date" required>
+
+          <label for="time">Preferred Time</label>
+          <input type="time" id="time" name="time" required>
+
+          <label for="mpesa">Mpesa Number</label>
+          <input type="tel" id="mpesa" name="mpesa" placeholder="2547XXXXXXXX" required>
+
+          <div class="deposit-pill" id="depositHint">Deposit due: Ksh 5,000</div>
+          <div class="form-note">
+            After booking, you can confirm the deposit payment. We will save your details and send a confirmation message to your preferred contact method.
+          </div>
+          <button class="button primary" type="submit">Submit Booking</button>
+          <div class="form-message" id="bookingMessage"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section-records">
+      <div class="container">
+        <div class="section-header">
+          <h2>Customer Booking Records</h2>
+          <p>Bookings saved on this device so your team can follow up quickly.</p>
+        </div>
+        <div class="booking-records" id="bookingRecords"></div>
+      </div>
+    </section>
+
+    <section class="section section-cancel">
+      <div class="container">
+        <div class="section-header">
+          <h2>Cancel or Change Booking</h2>
+          <p>If you need to cancel, we make the process easy with Mpesa refund guidance.</p>
+        </div>
+        <form class="form-card" id="cancellationForm">
+          <label for="bookingRef">Booking Reference</label>
+          <input type="text" id="bookingRef" name="bookingRef" placeholder="Enter reference" required>
+
+          <label for="cancelName">Name</label>
+          <input type="text" id="cancelName" name="cancelName" placeholder="Your name" required>
+
+          <label for="cancelPhone">Phone Number</label>
+          <input type="tel" id="cancelPhone" name="cancelPhone" placeholder="2547XXXXXXXX" required>
+
+          <label for="reason">Reason</label>
+          <textarea id="reason" name="reason" rows="4" placeholder="Tell us why you are canceling"></textarea>
+
+          <button class="button secondary" type="submit">Request Cancellation</button>
+          <div class="form-message" id="cancelMessage"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>LeGrand Beauty Hub</h3>
+        <p>Modern beauty for nails, locks, and full salon care.</p>
+      </div>
+      <div>
+        <p>Call: <a href="tel:+254706394162">+254 706 394 162</a></p>
+        <p>WhatsApp: <a href="https://wa.me/254706394162" target="_blank">Message us</a></p>
+        <p>Email: <a href="mailto:legrandbeautyhub@gmail.com">legrandbeautyhub@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

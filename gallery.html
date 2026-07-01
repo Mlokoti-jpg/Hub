@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | LeGrand Beauty Hub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-tag">LeGrand</span>
+        <h1>Beauty Hub</h1>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section-intro">
+      <div class="container">
+        <h2>Gallery</h2>
+        <p>Add new photos whenever you want. The gallery is stored in your browser so it can be updated after the website goes live.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h3>Admin: Add Photos</h3>
+        <p style="color: #dfd4d4; font-size: 0.9rem;">Enter your admin password to upload photos to the server.</p>
+        <form class="form-card" id="adminGalleryForm">
+          <label for="adminPassword">Admin Password</label>
+          <input type="password" id="adminPassword" name="adminPassword" placeholder="Enter admin password" required>
+
+          <label for="galleryImageInput">Upload Image</label>
+          <input type="file" id="galleryImageInput" accept="image/*" multiple required>
+
+          <label for="galleryCaption">Caption</label>
+          <input type="text" id="galleryCaption" name="galleryCaption" placeholder="Describe the photo" required>
+
+          <button class="button primary" type="submit">Add Gallery Photos</button>
+          <div class="form-message" id="galleryMessage"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Gallery</h2>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>LeGrand Beauty Hub</h3>
+        <p>Modern beauty for nails, locks, and full salon care.</p>
+      </div>
+      <div>
+        <p>Call: <a href="tel:+254706394162">+254 706 394 162</a></p>
+        <p>WhatsApp: <a href="https://wa.me/254706394162" target="_blank">Message us</a></p>
+        <p>Email: <a href="mailto:legrandbeautyhub@gmail.com">legrandbeautyhub@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
